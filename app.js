@@ -1,4 +1,4 @@
-﻿const games = (Array.isArray(window.GAME_CATALOG) ? window.GAME_CATALOG : [])
+const games = (Array.isArray(window.GAME_CATALOG) ? window.GAME_CATALOG : [])
   .filter((game) => game && game.title && game.url)
   .map((game) => ({ ...game, category: game.category || "Game", accent: game.accent || "#77d5ff" }));
 const grid = document.querySelector("#gameGrid");
