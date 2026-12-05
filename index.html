@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <script>
   if (sessionStorage.getItem("siteUnlocked") !== "true") {
     window.location.replace("class.html");
@@ -33,24 +33,20 @@
     <main class="app-shell">
       <aside id="library" class="sidebar">
         <section class="intro">
-          <p class="eyebrow">All assignments</p>
+          <p class="eyebrow">All games</p>
           <h1>skyline</h1>
-          <p>
-            A lot of "assignments" with "studying" for 
-            all "periods" with imported "assignments" 
-            from 3kh0 👍
-          </p>
+          <p>Games for your free time, all in one place, with a library you choose from.</p>
         </section>
 
         <label class="search-box">
-          <span>Search assignments</span>
+          <span>Search games</span>
           <input id="searchInput" type="search" placeholder="2048, run, slope...">
         </label>
 
 
         <section class="credits">
           <strong>Credit</strong>
-          <span>Imported "assignments": 3kh0</span>
+          <span>Game links you choose</span>
         </section>
       </aside>
 
@@ -58,9 +54,9 @@
         <div class="toolbar">
           <div>
             <p class="eyebrow">Now browsing</p>
-            <h2 id="resultTitle">All assigments</h2>
+            <h2 id="resultTitle">All games</h2>
           </div>
-          <p id="resultCount" class="count">0 assignments</p>
+          <p id="resultCount" class="count">0 games</p>
         </div>
 
         <div id="gameGrid" class="game-grid" aria-live="polite"></div>
@@ -83,6 +79,7 @@
   <iframe id="gameFrame" title="Game player" allowfullscreen></iframe>
 </dialog>
 
+<script src="games.js"></script>
 <script src="app.js"></script>
    <script>
   document.addEventListener("keydown", (event) => {
@@ -95,3 +92,5 @@
 
 </body>
 </html>
+
+
