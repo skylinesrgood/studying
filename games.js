@@ -1,0 +1,2 @@
+window.GAME_CATALOG = [
+];
